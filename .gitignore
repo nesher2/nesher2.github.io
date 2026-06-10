@@ -1,0 +1,12 @@
+# Build outputs
+build/
+build-*/
+onnx-cuda-ops/build/
+onnx-cuda-ops/build-*/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Generated ONNX demo model
+onnx-cuda-ops/python/cuda_simple_ops.onnx
